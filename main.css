@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* Custom props */
+:root {
+	--striking-color: #dfdfdf;
+}
+
+/* Global */
+html {
+	height: 100%;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+body {
+	height: 100%;
+	flex-direction: column;
+	font-family: 'Rubik', 'Arial', sans-serif;
+	background-color: var(--striking-color);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Container */
+.container {
+	width: 100%;
+	max-width: 1200px;
+	padding-left: 15px;
+	padding-right: 15px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Main content */
+.main-content {
+	flex-grow: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	margin-top: 100px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.btn-check:checked + .btn,
+.btn.active,
+.btn.show,
+.btn:first-child:active,
+:not(.btn-check) + .btn:active {
+	border-color: transparent;
+}
+
+.basket {
+	position: relative;
+}
+
+.basket-inner {
+	position: absolute;
+	background-color: #eddd2b;
+	color: #000;
+	width: 30px;
+	height: 30px;
+	align-items: center;
+	justify-content: center;
+	top: 2px;
+	right: -8px;
+	border-radius: 50px;
+	display: none;
+}
+
+.basket-icon {
+	font-size: 50px;
+}
+
+.basket-plus,
+.basket-minus {
+	cursor: pointer;
+}
+
+.basket-modal {
+	justify-content: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+}
+
+.modal-dialog {
+	max-width: 1000px;
+}
